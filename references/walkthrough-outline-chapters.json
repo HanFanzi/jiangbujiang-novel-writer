@@ -1,0 +1,246 @@
+[
+  {
+    "chapter": 1,
+    "volume_no": 1,
+    "title": "第1章 雾里问路",
+    "goal": "让主角在尸检报告上看到自己的名字",
+    "must_happen": [
+      "主角出场",
+      "抛出目标",
+      "留下钩子"
+    ],
+    "void": false
+  },
+  {
+    "chapter": 2,
+    "volume_no": 1,
+    "title": "第2章 雾里2",
+    "goal": "把线索往前推一格（第 2 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 3,
+    "volume_no": 1,
+    "title": "第3章 雾里3",
+    "goal": "把线索往前推一格（第 3 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 4,
+    "volume_no": 1,
+    "title": "第4章 雾里4",
+    "goal": "把线索往前推一格（第 4 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 5,
+    "volume_no": 1,
+    "title": "第5章 雾里5",
+    "goal": "把线索往前推一格（第 5 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 6,
+    "volume_no": 1,
+    "title": "第6章 雾里6",
+    "goal": "把线索往前推一格（第 6 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 7,
+    "volume_no": 1,
+    "title": "第7章 雾里7",
+    "goal": "把线索往前推一格（第 7 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 8,
+    "volume_no": 1,
+    "title": "第8章 雾里8",
+    "goal": "把线索往前推一格（第 8 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 9,
+    "volume_no": 1,
+    "title": "第9章 雾里9",
+    "goal": "把线索往前推一格（第 9 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 10,
+    "volume_no": 1,
+    "title": "第10章 雾里10",
+    "goal": "把线索往前推一格（第 10 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 11,
+    "volume_no": 1,
+    "title": "第11章 雾里11",
+    "goal": "把线索往前推一格（第 11 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 12,
+    "volume_no": 1,
+    "title": "第12章 雾里12",
+    "goal": "把线索往前推一格（第 12 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 13,
+    "volume_no": 1,
+    "title": "第13章 雾里13",
+    "goal": "把线索往前推一格（第 13 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 14,
+    "volume_no": 1,
+    "title": "第14章 雾里14",
+    "goal": "把线索往前推一格（第 14 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 15,
+    "volume_no": 1,
+    "title": "第15章 雾里15",
+    "goal": "把线索往前推一格（第 15 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 16,
+    "volume_no": 1,
+    "title": "第16章 雾里16",
+    "goal": "把线索往前推一格（第 16 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 17,
+    "volume_no": 1,
+    "title": "第17章 雾里17",
+    "goal": "把线索往前推一格（第 17 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 18,
+    "volume_no": 1,
+    "title": "第18章 雾里18",
+    "goal": "把线索往前推一格（第 18 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 19,
+    "volume_no": 1,
+    "title": "第19章 雾里19",
+    "goal": "把线索往前推一格（第 19 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 20,
+    "volume_no": 1,
+    "title": "第20章 雾里20",
+    "goal": "把线索往前推一格（第 20 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 21,
+    "volume_no": 1,
+    "title": "第21章 雾里21",
+    "goal": "把线索往前推一格（第 21 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 22,
+    "volume_no": 1,
+    "title": "第22章 雾里22",
+    "goal": "把线索往前推一格（第 22 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 23,
+    "volume_no": 1,
+    "title": "第23章 雾里23",
+    "goal": "把线索往前推一格（第 23 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 24,
+    "volume_no": 1,
+    "title": "第24章 雾里24",
+    "goal": "把线索往前推一格（第 24 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 25,
+    "volume_no": 1,
+    "title": "第25章 雾里25",
+    "goal": "把线索往前推一格（第 25 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 26,
+    "volume_no": 1,
+    "title": "第26章 雾里26",
+    "goal": "把线索往前推一格（第 26 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 27,
+    "volume_no": 1,
+    "title": "第27章 雾里27",
+    "goal": "把线索往前推一格（第 27 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 28,
+    "volume_no": 1,
+    "title": "第28章 雾里28",
+    "goal": "把线索往前推一格（第 28 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 29,
+    "volume_no": 1,
+    "title": "第29章 雾里29",
+    "goal": "把线索往前推一格（第 29 步）",
+    "must_happen": [],
+    "void": false
+  },
+  {
+    "chapter": 30,
+    "volume_no": 1,
+    "title": "第30章 雾里30",
+    "goal": "把线索往前推一格（第 30 步）",
+    "must_happen": [],
+    "void": false
+  }
+]

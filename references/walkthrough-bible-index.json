@@ -1,0 +1,16 @@
+[
+  {
+    "id": "CHAR-001",
+    "name": "沈默",
+    "type": "CHAR",
+    "lock": "hard",
+    "one_liner": "失忆三年的主角，靠一桩旧案找回自己"
+  },
+  {
+    "id": "CHAR-002",
+    "name": "罗海川",
+    "type": "CHAR",
+    "lock": "soft",
+    "one_liner": "搭档，藏着旧案卷宗的一页"
+  }
+]

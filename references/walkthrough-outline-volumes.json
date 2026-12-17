@@ -1,0 +1,23 @@
+[
+  {
+    "volume_no": 1,
+    "title": "江上雾",
+    "status": "writing",
+    "chapter_from": 1,
+    "chapter_to": 30,
+    "vol_goal": "沈默自证清白并拿到旧案卷宗",
+    "opening_conflict": "尸体的死亡时间落在他失忆的三年里",
+    "end_state": {
+      "protagonist_level": "锁定嫌疑",
+      "strongest_enemy": "抽走卷宗的人"
+    }
+  },
+  {
+    "volume_no": 2,
+    "title": "白露为霜",
+    "status": "planning",
+    "chapter_from": 31,
+    "chapter_to": 60,
+    "vol_goal": "把卷二骨架写到能开卷"
+  }
+]

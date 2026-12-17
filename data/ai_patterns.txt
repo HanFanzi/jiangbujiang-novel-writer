@@ -1,0 +1,7 @@
+# 类别<TAB>正则<TAB>建议<TAB>级别(warn|info，默认 warn)
+# 只收高置信度的。像「声音不大」「刚刚开始」这种正常写法不收——误报会让人不信检查结果。
+not-is-comparison	不是[^，。]{2,15}，?而是	直说后半句，去掉前半句铺垫	warn
+negation-parade	没有[^，。]{1,10}，没有[^，。]{1,10}，没有	只留一个否定，其余改陈述	warn
+trailer-ending	(没人|没有人)(知道|想到)的?是	换成具体悬念	warn
+empty-parallel	(是[^，。]{2,10}的，?也是[^，。]{2,10}的)	拆成两句陈述	warn
+cliche-density-tic	不由得	可删，或用更具体的动作代替	info

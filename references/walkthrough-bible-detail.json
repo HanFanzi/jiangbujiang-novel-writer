@@ -1,0 +1,22 @@
+{
+  "entities": [
+    {
+      "id": "CHAR-001",
+      "type": "CHAR",
+      "name": "沈默",
+      "level": "不明真相",
+      "alive": true,
+      "known": [],
+      "relations": {}
+    },
+    {
+      "id": "CHAR-002",
+      "type": "CHAR",
+      "name": "罗海川",
+      "level": "察觉异常",
+      "alive": true,
+      "known": [],
+      "relations": {}
+    }
+  ]
+}
